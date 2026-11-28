@@ -63,7 +63,7 @@
           "async": []
         }
       },
-      "path": "./abdelfattah-mohammed-site/BeforeAfter"
+      "path": "./BeforeAfter"
     },
     {
       "id": "_6b07d4a1825ed8800e8bdb43:Engine",
@@ -87,7 +87,7 @@
           "async": []
         }
       },
-      "path": "./abdelfattah-mohammed-site/Engine"
+      "path": "./Engine"
     }
   ]
 }

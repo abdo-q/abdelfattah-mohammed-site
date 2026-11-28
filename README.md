@@ -1,7 +1,7 @@
 # موقع عبدالفتاح محمد
 
-نسخة ثابتة من الموقع العربي، مهيأة للنشر عبر GitHub Pages. لم تُفعّل الاستضافة بعد لأن موصل GitHub الحالي لا يملك صلاحيات إدارة Pages.
+نسخة ثابتة من الموقع العربي منشورة عبر CDN عام، دون إنشاء حساب في خدمة الاستضافة.
 
-الرابط المتوقع بعد تفعيل Pages: https://abdo-q.github.io/abdelfattah-mohammed-site/
+رابط الموقع: https://raw.githack.com/abdo-q/abdelfattah-mohammed-site/raw-v1.0.0/index.html
 
-بعد تفعيل Pages بوضع GitHub Actions، يتم النشر تلقائيًا عند تحديث الفرع `main`.
+الرابط مثبت على tag `raw-v1.0.0` لهذه النسخة.
