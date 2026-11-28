@@ -1,0 +1,93 @@
+{
+  "id": "_6b07d4a1825ed8800e8bdb43",
+  "name": "_6b07d4a1825ed8800e8bdb43",
+  "metaData": {
+    "name": "_6b07d4a1825ed8800e8bdb43",
+    "type": "app",
+    "buildInfo": {
+      "buildVersion": "0.1.0",
+      "buildName": "weflash-engine"
+    },
+    "remoteEntry": {
+      "name": "remoteEntry.js",
+      "path": "",
+      "type": "global"
+    },
+    "types": {
+      "path": "",
+      "name": "",
+      "zip": "",
+      "api": ""
+    },
+    "globalName": "_6b07d4a1825ed8800e8bdb43",
+    "pluginVersion": "2.5.1",
+    "publicPath": "https://code-components.website-files.com/6b07d4a1825ed8800e8bdb43%2Fmodule%2F"
+  },
+  "shared": [],
+  "remotes": [],
+  "exposes": [
+    {
+      "id": "_6b07d4a1825ed8800e8bdb43:@webflow_renderer",
+      "name": "@webflow_renderer",
+      "assets": {
+        "js": {
+          "sync": [
+            "108.js",
+            "__federation_expose_scope_webflow_renderer.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./@webflow_renderer"
+    },
+    {
+      "id": "_6b07d4a1825ed8800e8bdb43:BeforeAfter",
+      "name": "BeforeAfter",
+      "assets": {
+        "js": {
+          "sync": [
+            "108.js",
+            "337.js",
+            "__federation_expose_BeforeAfter.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [
+            "4bf0ac2795b193f7f1e2.css"
+          ],
+          "async": []
+        }
+      },
+      "path": "./abdelfattah-mohammed-site/BeforeAfter"
+    },
+    {
+      "id": "_6b07d4a1825ed8800e8bdb43:Engine",
+      "name": "Engine",
+      "assets": {
+        "js": {
+          "sync": [
+            "108.js",
+            "337.js",
+            "130.js",
+            "__federation_expose_Engine.js"
+          ],
+          "async": [
+            "411.js",
+            "350.js",
+            "91.js"
+          ]
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./abdelfattah-mohammed-site/Engine"
+    }
+  ]
+}
